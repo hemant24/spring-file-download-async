@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: file-download
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/filedb
+    username: fileuser
+    password: filepass
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      "hibernate.jdbc.fetch_size": 1000
+      "hibernate.jdbc.batch_size": 1000
+    show-sql: false
+
+server:
+  port: 8080
